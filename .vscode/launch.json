@@ -1,0 +1,47 @@
+{
+  "configurations": [
+    {
+      "type": "node",
+      "args": [
+        "serve",
+        "--in-memory?"
+      ],
+      "console": "internalConsole",
+      "cwd": "${workspaceFolder}/CAP_DemoApp",
+      "env": {
+        "NODE_ENV": "development",
+        "run.config": "{\"handlerId\":\"cap_run_config_handler_id\",\"runnableId\":\"{\\\"projectPath\\\":\\\"/home/user/projects/CAP_DemoApp\\\",\\\"profileName\\\":\\\"development\\\"}\"}"
+      },
+      "envFile": "${workspaceFolder}/CAP_DemoApp/.env2",
+      "internalConsoleOptions": "openOnSessionStart",
+      "name": "Run CAP_DemoApp-3",
+      "request": "launch",
+      "runtimeExecutable": "cds",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
+    },
+    {
+      "name": "Run BTP_BE_CNTRL-1",
+      "request": "launch",
+      "type": "node",
+      "cwd": "${workspaceFolder}/BTP_BE_CNTRL",
+      "runtimeExecutable": "cds",
+      "args": [
+        "serve",
+        "--in-memory?"
+      ],
+      "console": "internalConsole",
+      "internalConsoleOptions": "openOnSessionStart",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "envFile": "${workspaceFolder}/BTP_BE_CNTRL/.env1",
+      "env": {
+        "NODE_ENV": "development",
+        "run.config": "{\"handlerId\":\"cap_run_config_handler_id\",\"runnableId\":\"{\\\"projectPath\\\":\\\"/home/user/projects/BTP_BE_CNTRL\\\",\\\"profileName\\\":\\\"development\\\"}\"}"
+      }
+    }
+  ],
+  "version": "0.2.0"
+}

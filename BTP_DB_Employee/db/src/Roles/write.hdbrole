@@ -1,0 +1,17 @@
+{
+    "role": {
+        "name": "BTP_DB_EMPLOYEES::Write",
+        "object_privileges": [
+            {
+                "name": "BTP_V.V_EMPLOYEES",
+                "type": "TABLE",
+                "privileges": [
+                    "INSERT",
+                    "UPDATE",
+                    "DELETE",
+                    "SELECT"
+                ]
+            }
+        ]
+    }
+}

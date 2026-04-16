@@ -1,0 +1,19 @@
+_schema-version: "2.1"
+ID: BTP_DB_Employee
+version: 0.0.3
+modules:
+- name: hdi_BTP_DB_EMPLOYEE_C
+  type: hdb
+  path: db
+  requires:
+  - name: hdi_BTP_DB_EMPLOYEE
+    properties:
+      TARGET_CONTAINER: ~{hdi-container-name}
+resources:
+- name: hdi_BTP_DB_EMPLOYEE
+  type: com.sap.xs.hdi-container
+  parameters:
+    config:
+      schema: BTP_DB_EMPLOYEE
+  properties:
+    hdi-container-name: ${service-name}

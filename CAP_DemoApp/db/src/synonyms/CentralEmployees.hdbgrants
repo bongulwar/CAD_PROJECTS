@@ -1,0 +1,22 @@
+{
+	"employee-db": {
+		"object_owner": {
+			"schema_roles": [
+				{
+					"roles": [
+						"BTP_DB_EMPLOYEES::Write#"
+					]
+				}
+			]
+		},
+		"application_user": {
+			"schema_roles": [
+				{
+					"roles": [
+						"BTP_DB_EMPLOYEES::Write"
+					]
+				}
+			]
+		}
+	}
+}
